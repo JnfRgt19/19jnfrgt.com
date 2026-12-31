@@ -46,8 +46,7 @@ header :focus-visible{outline-color:#E4E4DD}
 .actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:18px;font-family:var(--gothic);font-weight:700;font-size:.9375rem}
 .btn{display:inline-block;background:var(--ink);color:#EDEDE7;text-decoration:none;font-family:var(--gothic);font-weight:700;font-size:.9375rem;line-height:1.5;padding:12px 24px}
 .btn:hover{background:var(--feldgrau)}
-.lead-photo img{width:100%;height:clamp(260px,56vw,680px);object-fit:cover;object-position:50% 62%}
-@media(min-width:1500px){.lead-photo img{object-position:50% 42%}}
+.lead-photo img{width:100%;height:clamp(260px,56vw,680px);object-fit:cover;object-position:40% 8%}
 
 /* 箇条。番号を左に下げ、本文の頭をそろえる */
 section{padding-top:104px}
